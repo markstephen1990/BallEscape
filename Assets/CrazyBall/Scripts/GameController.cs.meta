@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7c5662ad0f5527a4aa70b4fc96677779
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 55646
+  packageName: Crazy Ball Complete Game Template (free tutorial game)
+  packageVersion: 1.5.2
+  assetPath: Assets/Crazyball-game-template/Scripts/GameController.cs
+  uploadId: 727358
